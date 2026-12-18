@@ -85,3 +85,5 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+
+- 2026-12-18 · Offline multi-timeframe research suite and cost checks in shared/cts-trend-breakout/ADAPTIVE.md. Trading defaults unchanged.
